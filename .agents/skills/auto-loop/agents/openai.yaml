@@ -1,4 +1,4 @@
 interface:
-  display_name: "Auto-Loop 科研探索"
-  short_description: "每轮对齐 Idea，各职责按需多人协作，从领域与数据关系探索方法，以充分证据推进并逐轮替换产物"
-  default_prompt: "使用 $auto-loop，完整读取实际技能，按独立研究目录的 Idea.md 推进已授权研究；每轮核对核心贡献与足够条件，各职责按需多人协作，从领域理论和数据关系探索针对性方法；有数据时先可视化再建模，按证据取舍路线、独立审查并替换产物，说明实际版本和运行边界。"
+  display_name: "Auto-Loop 自主科研"
+  short_description: "围绕人类 Idea 分析意义与可行性，自主开展技术研究并交付真实证据"
+  default_prompt: "使用 $auto-loop，完整读取实际技能，围绕我给定的 Idea 分析意义与可行性；核心意图不明时先讨论确认，已明确并授权研究时自主选择方法、实验和工作判据，持续取得真实证据；更换核心 Idea 前给出依据与建议，由我确认。"
